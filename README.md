@@ -1,6 +1,6 @@
 # Production Job Postings Pipeline (v2) - dbt + Databricks
 
-[![dbt Docs](https://img.shields.io/badge/dbt_docs-live-blue)](https://lukebarousse.github.io/dbt_Analytics_Engineering_Course/project2/)
+[![dbt Docs](https://img.shields.io/badge/dbt_docs-live-blue)](https://jonathasporrino.github.io/dbt-databricks-pipeline/)
 ![Databricks](https://img.shields.io/badge/warehouse-Databricks-FF3621)
 
 ![P2 pipeline architecture](img/p2_pipeline.png)
